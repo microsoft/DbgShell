@@ -55,7 +55,7 @@ course. But in my opinion they are not meeting people's needs.
   the larger problem. (for instance, two major shortcomings are: they are still too
   low-level (you have to deal with the dbgeng COM API), and there's no REPL)
 * The debugger team has recently introduce [Javascript
-  scripting](https://learn.microsoft.com/en-us/windows-hardware/drivers/debugger/javascript-debugger-scripting).
+  scripting](https://learn.microsoft.com/windows-hardware/drivers/debugger/javascript-debugger-scripting).
   Javascript is a much better (and more well-defined) language than the old windbg
   scripting language, but I think that PowerShell has some advantages, the largest of
   which is that nobody really uses a Javascript shell--PowerShell is much better as a

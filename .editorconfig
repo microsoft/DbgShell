@@ -1,4 +1,4 @@
-# You can learn more about editorconfig here: https://learn.microsoft.com/en-us/visualstudio/ide/editorconfig-code-style-settings-reference
+# You can learn more about editorconfig here: https://learn.microsoft.com/dotnet/fundamentals/code-analysis/code-style-rule-options
 [*]
 #Core editorconfig formatting - indentation
 
